@@ -1,0 +1,40 @@
+{
+  "agent_name": "Rahul",
+  "overall_score": 85,
+  "section_scores": {
+    "opening": 10,
+    "pitch": 35,
+    "objection_handling": 35,
+    "closing": 5
+  },
+  "outcome": "Failed",
+  "critical_feedback": [
+    {
+      "type": "Strength",
+      "timestamp": "00:28",
+      "observation": "Clearly explained 'Tier 1 Asset' system by highlighting the 25-year warranty of Enphase micro-inverters compared to cheaper string inverters that break in 5 years. This effectively justified the higher price with better technology.",
+      "rewrite": "N/A"
+    },
+    {
+      "type": "Strength",
+      "timestamp": "00:59",
+      "observation": "Handled the 'neighbor got it cheaper' objection by using a 'Math, Not Magic' approach. He broke down the hidden costs of cheaper systems, demonstrating that replacing an inverter in year 6 for 3 grand makes the cheaper option more expensive long-term.",
+      "rewrite": "N/A"
+    },
+    {
+      "type": "Weakness",
+      "timestamp": "00:00",
+      "observation": "The opening was professional and clear, but it missed the opportunity for a strong pattern interrupt or the 'Government Numbers' hook to immediately grab attention and establish value.",
+      "rewrite": "Hi Steve, Patrick from Solar Flow. Quick call, just getting back to you on your 6kW inquiry. I'm calling about how homeowners like yourself are now able to lock in their power bills for the next 25 years using the government's solar initiative. How does that sound?"
+    },
+    {
+      "type": "Weakness",
+      "timestamp": "01:37",
+      "observation": "Conceded too quickly to the 'I need to talk to the wife' objection. While he mentioned the rebates might drop, he didn't re-anchor the value or attempt an assumptive close, resulting in the customer ending the call with a passive 'I'll call you'.",
+      "rewrite": "I completely understand needing to discuss this with your wife, Steve. Many of our customers feel the same way. What they've found is that sitting down together with the proposal and understanding the numbers helps immensely. Usually, my customers choose between a virtual walkthrough tonight or a quick chat with your wife and I on a call tomorrow evening. Which works better for you?"
+    }
+  ],
+  "agent_role": "Closer",
+  "source_file": "Rahul_1770367315919.mp3",
+  "processed_at": "2026-02-06T08:42:19.778Z"
+}

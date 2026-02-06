@@ -1,0 +1,37 @@
+{
+  "agent_name": "Tier 1 Asset Agent",
+  "overall_score": 100,
+  "outcome": "Follow-up",
+  "critical_feedback": [
+    {
+      "type": "Strength",
+      "timestamp": "00:08",
+      "observation": "The agent immediately acknowledged the customer's skepticism, using a perfect 'Pattern Interrupt' to validate their feelings.",
+      "rewrite": "I completely hear you, Steve. Honestly, if someone told me I could get free electricity with zero catch, I'd be skeptical too."
+    },
+    {
+      "type": "Strength",
+      "timestamp": "00:20",
+      "observation": "Expertly used the 'Feel, Felt, Found' framework, empathizing with the customer's skepticism before introducing the 'Math, Not Magic' pivot.",
+      "rewrite": "Your spot on. A lot of our happiest customers felt exactly the same way before they saw the math. The thing is, we aren't saying your bill disappears by magic. We are saying you're currently paying 30 cents per kilowatt to the grid, and solar brings that cost down to 6 cents. That's just math, not magic. Does that distinction make sense?"
+    },
+    {
+      "type": "Strength",
+      "timestamp": "00:33",
+      "observation": "Clearly framed the value as a direct cost reduction from the grid, effectively communicating the 'Bill Swap' concept without making false promises.",
+      "rewrite": "We are saying you're currently paying 30 cents per kilowatt to the grid, and solar brings that cost down to 6 cents."
+    },
+    {
+      "type": "Strength",
+      "timestamp": "00:50",
+      "observation": "Used an excellent assumptive and conditional close, securing agreement to move forward and look at the numbers, demonstrating confidence and transparency.",
+      "rewrite": "So, let's just look at the numbers. If it saves you money, great. If not, we shake hands and part friends. Does that sound fair?"
+    },
+    {
+      "type": "Strength",
+      "timestamp": "00:28",
+      "observation": "Maintained full compliance by explicitly stating what solar isn't (magic, free) and clarifying what it is (cost reduction), avoiding any false promises.",
+      "rewrite": "The thing is, we aren't saying your bill disappears by magic. We are saying you're currently paying 30 cents per kilowatt to the grid, and solar brings that cost down to 6 cents."
+    }
+  ]
+}

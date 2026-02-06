@@ -1,0 +1,40 @@
+{
+  "agent_name": "Krish",
+  "overall_score": 100,
+  "outcome": "Booked",
+  "critical_feedback": [
+    {
+      "type": "Strength",
+      "timestamp": "00:09",
+      "observation": "The agent immediately acknowledged and validated the customer's need to consult their wife, stating, '100%, Steve. I actually respect that. You shouldn't make a decision this big without her.' This perfectly aligns with the 'Spouse Delay' Lock by showing respect and empathy.",
+      "rewrite": "N/A - This script was perfect."
+    },
+    {
+      "type": "Strength",
+      "timestamp": "00:20",
+      "observation": "The agent masterfully refused the 'email trap' by explaining the negative consequences for the customer and his wife, framing it as a 'headache for both of you' due to anticipated unanswered questions. This brilliantly demonstrates how to redirect from the email request while maintaining rapport.",
+      "rewrite": "N/A - This script was perfect."
+    },
+    {
+      "type": "Strength",
+      "timestamp": "00:35",
+      "observation": "The agent skillfully pivoted to proposing and securing a 15-minute joint meeting with the spouse. They offered a specific time ('6 PM tonight'), emphasized the benefit of direct answers for the spouse, and framed it as a joint decision-making process with 'no pressure'.",
+      "rewrite": "N/A - This script was perfect."
+    },
+    {
+      "type": "Strength",
+      "timestamp": "00:48",
+      "observation": "The agent used an excellent assumptive close on the proposed time, asking, 'How does 6 PM sound?' This direct approach effectively secured the commitment for the joint meeting.",
+      "rewrite": "N/A - This script was perfect."
+    },
+    {
+      "type": "Strength",
+      "timestamp": "00:56",
+      "observation": "The agent confidently confirmed the next step, reinforcing the scheduled joint meeting.",
+      "rewrite": "N/A - This script was perfect."
+    }
+  ],
+  "agent_role": "Customer Support",
+  "source_file": "Krish_1770284955937.mp3",
+  "processed_at": "2026-02-05T09:49:44.203Z"
+}

@@ -1,0 +1,43 @@
+{
+  "agent_name": "Liam",
+  "overall_score": 100,
+  "outcome": "Booked",
+  "critical_feedback": [
+    {
+      "type": "Strength",
+      "timestamp": "00:14",
+      "observation": "Immediately used the 'Pattern Interrupt' by asking 'Did I catch you at a bad time?' while simultaneously setting the 'Government Numbers' hook about rebates.",
+      "rewrite": "Did I catch you at a bad time? I'm just getting back to you regarding the inquiry you placed online about the rebates for your property."
+    },
+    {
+      "type": "Strength",
+      "timestamp": "00:20",
+      "observation": "Masterfully handled the initial objection ('I didn't inquire about anything. I'm busy') with empathy and the 'Math, Not Magic' pivot, validating the customer's skepticism and offering an objective assessment without selling.",
+      "rewrite": "I totally get that, David. I'll be super quick. I'm not trying to sell you panels today. My job is strictly to look at your roof and your power bill to see if the government numbers actually stack up for you. If they don't, I'll be the first to tell you to stick with the grid. Is that fair enough?"
+    },
+    {
+      "type": "Strength",
+      "timestamp": "00:45",
+      "observation": "Efficiently conducted discovery by asking for the quarterly bill amount, framing it with a benchmark to simplify the customer's response.",
+      "rewrite": "Just quickly, are your quarterly bills usually over that $400 mark?"
+    },
+    {
+      "type": "Strength",
+      "timestamp": "01:04",
+      "observation": "Effectively framed the value proposition as a 'Bill Swap,' explaining the benefit in simple, compelling terms directly linked to the customer's current spending.",
+      "rewrite": "Basically, instead of renting your power from the grid forever, we swap that bill for a solar asset that pays itself off."
+    },
+    {
+      "type": "Strength",
+      "timestamp": "01:16",
+      "observation": "Addressed the 'What's the catch?' objection with confidence, reinforcing the 'Math, Not Magic' principle and differentiating the service by focusing on 'design' over just 'panels.'",
+      "rewrite": "No catch, just math. Look, David, the panels are just panels. The magic is in the design."
+    },
+    {
+      "type": "Strength",
+      "timestamp": "01:24",
+      "observation": "Executed a perfect 'Assumptive Close' by offering two specific times for the engineer's visit, making it easy for the customer to choose and commit.",
+      "rewrite": "I've got a senior engineer free tomorrow at 10 AM or 2 PM to just run the numbers for you. Which of those works better?"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "agent_name": "Patrick",
+  "overall_score": 100,
+  "outcome": "Booked",
+  "critical_feedback": [
+    {
+      "type": "Strength",
+      "timestamp": "00:09",
+      "observation": "Immediately acknowledged the customer's need to consult his wife and validated his feeling, respecting the importance of a joint decision.",
+      "rewrite": "100%, Steve, I actually respect that. You shouldn't make a decision this big without her."
+    },
+    {
+      "type": "Strength",
+      "timestamp": "00:20",
+      "observation": "Skillfully refused the email trap by explaining the potential complications and 'headache' it would cause for both the customer and his wife, demonstrating foresight and value.",
+      "rewrite": "The only issue is, if I just send you an an email, she's going to have 50 questions that you might not be able to answer. And then it just becomes a headache for both of you."
+    },
+    {
+      "type": "Strength",
+      "timestamp": "00:35",
+      "observation": "Successfully locked a joint meeting by proposing a specific time when the wife would be available, offering to answer her questions directly, and reiterating 'no pressure' to facilitate the decision.",
+      "rewrite": "Why don't we do this? Let's book a 15-minute slot when she's home, say 6 PM tonight? I can answer her questions directly and you guys can decide together. No pressure. How does 6 PM sound?"
+    },
+    {
+      "type": "Strength",
+      "timestamp": "00:56",
+      "observation": "Confirmed the booked meeting professionally, ending the call on a positive and clear note.",
+      "rewrite": "Perfect. I'll see you both then."
+    }
+  ]
+}
