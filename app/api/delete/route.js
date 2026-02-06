@@ -19,7 +19,7 @@ export async function POST(req) {
 
         // Resolve paths
         const dashboardRoot = process.cwd();
-        const projectRoot = path.resolve(dashboardRoot, '..');
+        const projectRoot = dashboardRoot;
         const reportsDir = path.join(projectRoot, 'call_reports');
         const assetsDir = path.join(projectRoot, 'gold_standard_assets');
 

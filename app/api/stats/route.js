@@ -5,7 +5,7 @@ import path from 'path';
 
 export async function GET() {
     try {
-        const reportsDir = path.join(process.cwd(), '../call_reports');
+        const reportsDir = path.join(process.cwd(), 'call_reports');
 
         if (!fs.existsSync(reportsDir)) {
             return NextResponse.json({

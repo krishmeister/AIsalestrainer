@@ -8,7 +8,7 @@ export default async function ReportDetail({ params }) {
     const { filename } = await params;
     const decodedFilename = decodeURIComponent(filename);
 
-    const reportsDir = path.join(process.cwd(), '../call_reports');
+    const reportsDir = path.join(process.cwd(), 'call_reports');
     const filePath = path.join(reportsDir, decodedFilename);
 
     let report = null;

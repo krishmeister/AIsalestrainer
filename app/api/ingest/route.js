@@ -13,7 +13,7 @@ export async function POST(req) {
     // PHASE 1: PATH RESOLUTION (LOG EVERYTHING)
     // ============================================================
     const dashboardRoot = process.cwd(); // Usually .../solar_sales_trainer/dashboard
-    const projectRoot = path.resolve(dashboardRoot, '..'); // .../solar_sales_trainer
+    const projectRoot = dashboardRoot; // .../solar_sales_trainer
     const scriptPath = path.resolve(projectRoot, 'trainer_brain.py');
     const uploadDir = path.resolve(projectRoot, 'gold_standard_assets');
     const reportsDir = path.resolve(projectRoot, 'call_reports');

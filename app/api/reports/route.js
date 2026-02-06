@@ -4,7 +4,7 @@ import path from 'path';
 import { NextResponse } from 'next/server';
 
 export async function GET() {
-    const reportsDir = path.join(process.cwd(), '../call_reports');
+    const reportsDir = path.join(process.cwd(), 'call_reports');
 
     let reports = [];
     try {

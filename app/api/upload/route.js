@@ -20,13 +20,13 @@ export async function POST(req) {
         // Save to gold_standard_assets
         // Path: solar_sales_trainer/gold_standard_assets
         // Relative from dashboard/app/api/upload: ../../../gold_standard_assets
-        const uploadDir = path.join(process.cwd(), '../gold_standard_assets');
+        const uploadDir = path.join(process.cwd(), 'gold_standard_assets');
         const filePath = path.join(uploadDir, filename);
 
         await writeFile(filePath, buffer);
 
         // Execute Trainer Brain
-        const scriptPath = path.join(process.cwd(), '../trainer_brain.py');
+        const scriptPath = path.join(process.cwd(), 'trainer_brain.py');
 
         return new Promise((resolve, reject) => {
             const pythonProcess = spawn('python', [scriptPath, 'grade', filename], {

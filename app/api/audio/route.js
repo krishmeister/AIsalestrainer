@@ -20,7 +20,7 @@ export async function GET(req) {
     // Resolve path to gold_standard_assets
     // We assume the same structure as ingestion: project_root/gold_standard_assets
     const dashboardRoot = process.cwd();
-    const projectRoot = path.resolve(dashboardRoot, '..');
+    const projectRoot = process.cwd();
     const assetPath = path.join(projectRoot, 'gold_standard_assets', filename);
 
     if (!existsSync(assetPath)) {
